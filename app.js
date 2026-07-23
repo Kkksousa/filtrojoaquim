@@ -43,8 +43,6 @@ trocar.onclick = () => {
 
 tirar.onclick = () => {
 
-    alert("Cliquei!");
-
     flash.style.opacity = "1";
 
     setTimeout(() => {
@@ -83,43 +81,13 @@ function capturar(){
     const x = (larguraTela - larguraDesenhada) / 2;
     const y = (alturaTela - alturaDesenhada) / 2;
 
-    if(frontal){
-
-        ctx.save();
-
-        ctx.translate(larguraTela,0);
-
-        ctx.scale(-1,1);
-
-        ctx.drawImage(
-
-            camera,
-
-            larguraTela - x - larguraDesenhada,
-            y,
-
-            larguraDesenhada,
-            alturaDesenhada
-
-        );
-
-        ctx.restore();
-
-    }else{
-
-        ctx.drawImage(
-
-            camera,
-
-            x,
-            y,
-
-            larguraDesenhada,
-            alturaDesenhada
-
-        );
-
-    }
+ctx.drawImage(
+    camera,
+    x,
+    y,
+    larguraDesenhada,
+    alturaDesenhada
+);
 
     const img = new Image();
 
