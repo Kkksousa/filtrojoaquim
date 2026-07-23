@@ -2,29 +2,30 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Filtro Joaquim</title>
+<meta
+    name="viewport"
+    content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+    <title>Arraiá do Joaquim</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+<div class="camera-container">
 
-    <h1>🎉 Filtro Joaquim 🎉</h1>
+    <video id="camera" autoplay playsinline></video>
 
-    <div class="camera-container">
-        <video id="camera" autoplay playsinline></video>
+    <img id="moldura" src="assets/moldura.png">
 
-        <img id="moldura" src="assets/moldura.png">
+    <div id="flash"></div>
 
-    </div>
+    <button id="trocarCamera">🔄</button>
 
-    <button id="tirarFoto">
-        📸 Tirar Foto
-    </button>
+    <button id="tirarFoto"></button>
 
-    <canvas id="canvas"></canvas>
+</div>
 
-    <script src="app.js"></script>
+<canvas id="canvas"></canvas>
 
+<script src="app.js"></script>
 </body>
 </html>
